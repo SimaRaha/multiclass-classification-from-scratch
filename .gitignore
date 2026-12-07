@@ -220,3 +220,4 @@ __marimo__/
 .streamlit/secrets.toml
 .DS_Store
 anaconda_projects/
+.virtual_documents/
