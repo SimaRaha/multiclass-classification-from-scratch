@@ -1,6 +1,6 @@
 # Multiclass Classification from Scratch: One-vs-All and All-Pairs
 
-DATA 2060 final project by team **Yes Free Dinner**.
+Final project for **DATA 2060 (Machine Learning: From Theory to Algorithms)**, Brown University, Fall 2026, by team **Yes Free Dinner**.
 
 ## Overview
 
